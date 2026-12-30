@@ -17,3 +17,7 @@ I build web and mobile apps from Dhaka, Bangladesh. My projects cover full-stack
 - **Mobile:** Flutter
 - **Backend:** NestJS, Flask, Firebase, SQLite, Redis
 - **Machine learning:** PyTorch, computer vision
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/tauhidul-islam-187859432/)
